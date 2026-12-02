@@ -1,0 +1,6 @@
+{
+  "name": "Hair Journey",
+  "description": "90-day companion for tracking hair serum roll-on and biotin gummies routines, supply planning, check-ins, and honest milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
